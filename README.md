@@ -60,12 +60,4 @@ SRV1 có hai pool DHCP. Pool OFFICE cấp từ 192.168.10.100, gateway 192.168.1
 | 10 | Điện thoại không vào được Wi-Fi do sai passphrase ([ảnh](screenshots/24-ca10-wifi-wrong-passphrase.png)) | Wi-Fi không cấp được IP, so lại passphrase với AP | Nhập đúng passphrase ([ảnh](screenshots/25-ca10-wifi-fixed.png)) |
 | 11 | Điện thoại không vào được Wi-Fi do sai SSID ([ảnh](screenshots/26-ca11-wifi-wrong-ssid.png)) | Không có IP, so lại tên SSID với AP | Đặt lại SSID GUEST-WIFI |
 
-Chi tiết từng ca và mẫu ticket: [docs/incidents.md](docs/incidents.md). Báo cáo tổng hợp: [docs/bao-cao-su-co.md](docs/bao-cao-su-co.md).
-
-## Ghi chú
-
-Packet Tracer không tái hiện được lỗi sai subnet mask (đặt 255.255.255.252 vẫn ping được gateway) nên lỗi này không đưa vào. Lỗi IP trùng chưa làm.
-
-Pool `serverPool` mặc định của SRV1 không xóa được qua giao diện Packet Tracer. Pool này được để lại với gateway 192.168.10.1, DNS 192.168.10.5 và dải bắt đầu từ 192.168.10.200, nên không đụng vùng OFFICE.
-
-File mạng: [office-network.pkt](office-network.pkt).
+Chi tiết từng ca: [docs/incidents.md](docs/incidents.md). Báo cáo tổng hợp: [docs/bao-cao-su-co.md](docs/bao-cao-su-co.md).
